@@ -45,7 +45,7 @@ class StoryLandApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final user = AuthService.currentUser;
-    final initialEmail = user?.email ?? 'reader@storyland.com';
+    final initialEmail = user?.email ?? 'reader@katiba.com';
     final initialName = initialEmail.split('@').first;
     final initialRole = AuthService.isDeveloper ? 'developer' : 'reader';
 
@@ -58,7 +58,7 @@ class StoryLandApp extends StatelessWidget {
       child: Consumer<AppSettings>(
         builder: (context, settings, child) {
           return MaterialApp(
-            title: 'StoryLand',
+            title: 'Katiba App',
             debugShowCheckedModeBanner: false,
             theme: AppTheme.lightTheme,
             darkTheme: AppTheme.darkTheme,
